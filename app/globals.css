@@ -1,0 +1,15 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+input, button, textarea, select {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button { cursor: pointer; }
+
+/* Safe area support for notched phones */
+.safe-top    { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Remove number input spinners */
+input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }

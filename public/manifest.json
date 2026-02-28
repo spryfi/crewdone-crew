@@ -1,0 +1,18 @@
+{
+  "name": "CrewDone Crew",
+  "short_name": "CrewDone",
+  "description": "Your jobs for today",
+  "start_url": "/route",
+  "display": "standalone",
+  "background_color": "#060606",
+  "theme_color": "#060606",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
